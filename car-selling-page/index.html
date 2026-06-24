@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoDrive - Buy Cars</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">AutoDrive</h1>
+      <p class="tagline">Find your perfect ride</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <div class="filter-group">
+        <label for="brand">Brand</label>
+        <select id="brand">
+          <option value="all">All Brands</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="minPrice">Min Price</label>
+        <input type="number" id="minPrice" placeholder="$0" min="0">
+      </div>
+      <div class="filter-group">
+        <label for="maxPrice">Max Price</label>
+        <input type="number" id="maxPrice" placeholder="$100,000" min="0">
+      </div>
+      <div class="filter-group">
+        <label for="minYear">Min Year</label>
+        <input type="number" id="minYear" placeholder="2015" min="2000" max="2026">
+      </div>
+      <div class="filter-group">
+        <label for="maxYear">Max Year</label>
+        <input type="number" id="maxYear" placeholder="2026" min="2000" max="2026">
+      </div>
+      <button class="btn btn-clear" id="clearFilters">Clear</button>
+    </section>
+
+    <div class="results-bar">
+      <span id="resultCount">Showing 0 cars</span>
+    </div>
+
+    <section class="car-grid" id="carGrid"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 AutoDrive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
